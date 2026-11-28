@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Conda environment
+assignmentenv/
+
+# Environment variables
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db
