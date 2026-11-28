@@ -1,0 +1,10 @@
+# Dependency versions are pinned to ensure reproducibility.
+# HTTP requests and API integration
+requests==2.34.2
+
+# Testing
+pytest==9.2.0
+
+# NLP preprocessing and lemmatization
+nltk==3.10.4
+
